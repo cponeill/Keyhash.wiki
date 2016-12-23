@@ -1,13 +1,20 @@
-List of resources for Bitcoin and the Blockchain
+### List of resources for Bitcoin and the Blockchain
 
-Coins:
+## Coins:
+
 [Bitcoin](http://bitcoin.org/)
+
 [Ethereum](https://www.ethereum.org/)
+
 [Zcash](https://z.cash/)
-Ripple
-Counterparty
-Coloredcoins
-Coinprism
+
+[Ripple](https://ripple.com/)
+
+[Counterparty](http://counterparty.io/)
+
+[Coloredcoins](http://coloredcoins.org/)
+
+[Coinprism](https://www.coinprism.com/)
 
 Explorers:
 Ether Camp

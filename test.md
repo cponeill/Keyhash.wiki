@@ -1,4 +1,4 @@
-# Crypto-currency and Blockchain resources.
+# Crypto-Currency and Blockchain resources.
 
 ## Coins:
 
@@ -30,7 +30,9 @@
 
 [Ethereum Network Stats](https://stats.ethdev.com/)
 
-## Blockchain/Wallets:
+[Tradeblock](https://tradeblock.com/markets)
+
+## Blockchains:
 
 [Dragonchain](https://dragonchain.github.io/)
 
@@ -38,13 +40,19 @@
 
 [Hyperledger](https://www.hyperledger.org/)
 
-[Tradeblock[(https://tradeblock.com/markets)
+[Mediachain](http://www.mediachainlabs.com/)
+
+[Context Labs](https://www.contextlabs.com/)
+
+[R3](http://www.r3cev.com/)
+
+## Wallets:
 
 [Blockchain.info Wallet](https://blockchain.info/)
 
 [Ether.li Wallet](https://www.ether.li/)
 
-API’s (Bitcoin, Ethereum, Blockchain):
+## API’s and Apps (Bitcoin, Ethereum, Blockchain):
 Blockcypher
 Coinbase
 Toshi.io

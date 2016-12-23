@@ -42,6 +42,8 @@
 
 [Mediachain](http://www.mediachainlabs.com/)
 
+[Chain Core](https://github.com/chain/chain)
+
 [Context Labs](https://www.contextlabs.com/)
 
 [R3](http://www.r3cev.com/)
@@ -67,9 +69,13 @@
 [Tierion](https://tierion.com/docs)
 
 [BCoin](http://bcoin.io/docs/index.html) - JS implementation of a Bitcoin node. Runs [Purse.io](https://www.purse.io)
-Bitgo
-Blockr.io
-Chain Core
-Bitcoin Bootcamp Code
-21.co (Bitcoin Micropayments)
-Request402 (Example of API built with bitcoin micropayments)
+
+[Bitgo](https://www.bitgo.com/api/)
+
+[Blockr.io](http://blockr.io/documentation/api)
+
+[Bitcoin Bootcamp Code](https://github.com/bitcoin-bootcamp/bitcoin-exercises) - Exercises for Bitcoin bootcamp in Silivon Valley October 2016.
+
+[21.co](https://21.co/learn) - Bitcoin Micropayments
+
+[Request402](https://www.request402.com) - Example of API built with bitcoin micropayments

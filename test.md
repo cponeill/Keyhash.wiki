@@ -53,16 +53,23 @@
 [Ether.li Wallet](https://www.ether.li/)
 
 ## API’s and Apps (Bitcoin, Ethereum, Blockchain):
-Blockcypher
-Coinbase
-Toshi.io
-Bitnodes
-Blockchain.info
-Tierion
-21.co (Bitcoin Micropayments)
-Bcoin (JS implementation of a Bitcoin node. Runs Purse.io)
+
+[Blockcypher](http://blockcypher/)
+
+[Coinbase](https://developers.coinbase.com/)
+
+[Toshi.io](https://toshi.io/)
+
+[Bitnodes](https://bitnodes.21.co/api/)
+
+[Blockchain.info](https://blockchain.info/api)
+
+[Tierion](https://tierion.com/docs)
+
+[BCoin](http://bcoin.io/docs/index.html) - JS implementation of a Bitcoin node. Runs [Purse.io](https://www.purse.io)
 Bitgo
 Blockr.io
 Chain Core
 Bitcoin Bootcamp Code
+21.co (Bitcoin Micropayments)
 Request402 (Example of API built with bitcoin micropayments)

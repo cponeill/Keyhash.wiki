@@ -1,4 +1,4 @@
-### List of resources for Bitcoin and the Blockchain
+### List of Cryptocurrency and Blockchain resources.
 
 ## Coins:
 

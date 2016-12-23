@@ -1,0 +1,40 @@
+List of resources for Bitcoin and the Blockchain
+
+Coins:
+[Bitcoin](http://bitcoin.org/)
+Ethereum
+Zcash
+Ripple
+Counterparty
+Coloredcoins
+Coinprism
+
+Explorers:
+Ether Camp
+Blockchain.info
+Trade Block
+Blockr.io
+Coingecko
+Bitnodes
+
+Blockchain/Wallets:
+Dragonchain
+Multichain
+Hyperledger
+Blockchain.info
+Ether.li
+
+API’s (Bitcoin, Ethereum, Blockchain):
+Blockcypher
+Coinbase
+Toshi.io
+Bitnodes
+Blockchain.info
+Tierion
+21.co (Bitcoin Micropayments)
+Bcoin (JS implementation of a Bitcoin node. Runs Purse.io)
+Bitgo
+Blockr.io
+Chain Core
+Bitcoin Bootcamp Code
+Request402 (Example of API built with bitcoin micropayments)

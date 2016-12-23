@@ -2,9 +2,7 @@ List of resources for Bitcoin and the Blockchain
 
 Coins:
 [Bitcoin](http://bitcoin.org/)
-
 [Ethereum](https://www.ethereum.org/)
-
 [Zcash](https://z.cash/)
 Ripple
 Counterparty

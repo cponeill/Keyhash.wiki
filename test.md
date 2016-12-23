@@ -1,4 +1,4 @@
-### List of Cryptocurrency and Blockchain resources.
+# List of Crypto-currency and Blockchain resources.
 
 ## Coins:
 
@@ -16,15 +16,19 @@
 
 [Coinprism](https://www.coinprism.com/)
 
-Explorers:
-Ether Camp
-Blockchain.info
-Trade Block
-Blockr.io
-Coingecko
-Bitnodes
+## Explorers:
 
-Blockchain/Wallets:
+[Ether Camp](https://live.ether.camp/)
+
+[Blockchain.info](https://blockchain.info/)
+
+[Trade Block](https://tradeblock.com/markets)
+
+[Blockr.io](http://blockr.io/)
+
+[Bitnodes](https://bitnodes.21.co/)
+
+## Blockchain/Wallets:
 Dragonchain
 Multichain
 Hyperledger

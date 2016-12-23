@@ -1,4 +1,4 @@
-# List of Crypto-currency and Blockchain resources.
+# Crypto-currency and Blockchain resources.
 
 ## Coins:
 
@@ -28,12 +28,21 @@
 
 [Bitnodes](https://bitnodes.21.co/)
 
+[Ethereum Network Stats](https://stats.ethdev.com/)
+
 ## Blockchain/Wallets:
-Dragonchain
-Multichain
-Hyperledger
-Blockchain.info
-Ether.li
+
+[Dragonchain](https://dragonchain.github.io/)
+
+[Multichain](http://www.multichain.com/)
+
+[Hyperledger](https://www.hyperledger.org/)
+
+[Tradeblock[(https://tradeblock.com/markets)
+
+[Blockchain.info Wallet](https://blockchain.info/)
+
+[Ether.li Wallet](https://www.ether.li/)
 
 API’s (Bitcoin, Ethereum, Blockchain):
 Blockcypher
